@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Goals</title>
+<link rel="stylesheet" href="style.css">
+<link rel="apple-touch-icon" href="icon.png">
+</head>
+
+<body>
+
+<h1>🎯 My Goals</h1>
+
+<div id="counter">
+    Obiettivi completati: <span id="totalCompleted">0</span>
+</div>
+
+<h2>Aggiungi Obiettivo</h2>
+
+<input type="text" id="title" placeholder="Titolo">
+<input type="text" id="category" placeholder="Categoria">
+
+<select id="type">
+    <option value="simple">Semplice</option>
+    <option value="progress">Con progresso</option>
+</select>
+
+<input type="number" id="target" placeholder="Target (se progresso)">
+<button onclick="addGoal()">Aggiungi</button>
+
+<h2>Lista Obiettivi</h2>
+<div id="goalsList"></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
